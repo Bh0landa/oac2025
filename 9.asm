@@ -1,9 +1,9 @@
 .data
-	pergunta: .asciiz "Qual é o seu nome? "
-	saudacao: .asciiz "Olá, "
+	pergunta: .asciiz "Qual Ã© o seu nome? "
+	saudacao: .asciiz "OlÃ¡, "
 	nome: .space 25
 .text
-	#impressão da pergunta
+	#impressÃ£o da pergunta
 	li $v0, 4
 	la $a0, pergunta
 	syscall
@@ -14,12 +14,12 @@
 	la $a1, 25
 	syscall
 	
-	#mostra a saudação
+	#mostra a saudaï¿½ï¿½o
 	li $v0, 4
 	la $a0, saudacao
 	syscall
 	
-	#impressão do nome
+	#impressï¿½o do nome
 	li $v0, 4
 	la $a0, nome
 	syscall

@@ -1,9 +1,9 @@
 .data
-	igual: .asciiz "O número é igual a zero."
-	maior: .asciiz "O número é maior que zero."
-	menor: .asciiz "O número é menor que zero."
+	igual: .asciiz "O nÃºmero Ã© igual a zero."
+	maior: .asciiz "O nÃºmero Ã© maior que zero."
+	menor: .asciiz "O nÃºmero Ã© menor que zero."
 .text
-	#ler o número inteiro
+	#ler o nÃºmero inteiro
 	li $v0, 5
 	syscall
 	
@@ -14,7 +14,7 @@
 	blt $t0, $zero, imprimemenor
 	
 	imprimeigual:
-		#imprime que o número é zero
+		#imprime que o nÃºmero Ã© zero
 		li $v0, 4
 		la $a0, igual
 		syscall
@@ -24,7 +24,7 @@
 		syscall
 		
 	imprimemaior:
-		#imprime que o número é maior que zero
+		#imprime que o nÃºmero Ã© maior que zero
 		li $v0, 4
 		la $a0, maior
 		syscall
@@ -34,7 +34,7 @@
 		syscall
 		
 	imprimemenor:
-		#imprime que o número é menor que zero
+		#imprime que o nÃºmero Ã© menor que zero
 		li $v0, 4
 		la $a0, menor
 		syscall

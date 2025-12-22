@@ -1,19 +1,19 @@
 .data
-	msg: .asciiz "Forneça um número decimal: "
+	msg: .asciiz "ForneÃ§a um nÃºmero decimal: "
 	zero: .double 0.0
 .text
-	#imprimindo mensagem para o usuário
+	#imprimindo mensagem para o usuÃ¡rio
 	li $v0, 4
 	la $a0, msg
 	syscall
 	
-	#lendo número
+	#lendo nï¿½mero
 	li $v0, 7
 	syscall
 	
 	ldc1 $f2, zero
 	add.d $f12, $f2, $f0
 	
-	#imprimindo número inteiro
+	#imprimindo nï¿½mero inteiro
 	li $v0, 3
 	syscall

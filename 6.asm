@@ -8,8 +8,8 @@
 	move $a0, $s0
 	syscall
 	
-	li $v0, 11 #imprimir caractere com código ASCII
-	li $a0, 10 #código para pular linha
+	li $v0, 11 #imprimir caractere com cÃ³digo ASCII
+	li $a0, 10 #cÃ³digo para pular linha
 	syscall
 	
 	li $v0, 1

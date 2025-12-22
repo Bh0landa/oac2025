@@ -1,6 +1,6 @@
 .data
-	saudacao: .asciiz "Ol·. Por favor, forneÁa sua idade: "
-	saida: .asciiz "Sua idade È "
+	saudacao: .asciiz "Ol√°. Por favor, forne√ßa sua idade: "
+	saida: .asciiz "Sua idade √© "
 .text
 	li $v0, 4 #imprimir uma string
 	la $a0, saudacao

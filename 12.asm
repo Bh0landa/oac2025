@@ -1,22 +1,22 @@
 .data
-	msg: .asciiz "Forneça um número: "
-	par: .asciiz "O número é par."
-	impar: .asciiz "O número é ímpar."
+	msg: .asciiz "ForneÃ§a um nÃºmero: "
+	par: .asciiz "O nÃºmero Ã© par."
+	impar: .asciiz "O nÃºmero Ã© Ã­mpar."
 
 .text
-	#imprimindo mensagem para o usuário
+	#imprimindo mensagem para o usuÃ¡rio
 	li $v0, 4
 	la $a0, msg
 	syscall
 	
-	#ler o número
+	#ler o nÃºmero
 	li $v0, 5
 	syscall
 	
 	li $t0, 2
 	div, $v0, $t0
 	
-	mfhi $t1 #resto da divião
+	mfhi $t1 #resto da divisÃ£o
 	
 	beq $t1, $zero, imprimePar
 	li $v0, 4
