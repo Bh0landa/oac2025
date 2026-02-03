@@ -7,13 +7,13 @@
 	la $a0, msg
 	syscall
 	
-	#lendo n�mero
+	#lendo número
 	li $v0, 6
 	syscall
 	
 	lwc1 $f1, zero
 	add.s $f12, $f1, $f0
 	
-	#imprimindo n�mero inteiro
+	#imprimindo número inteiro
 	li $v0, 2
 	syscall
